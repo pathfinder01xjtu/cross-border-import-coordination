@@ -22,7 +22,3 @@ To regenerate the workbooks, run in MATLAB from the folder that contains `data/`
 ```
 addpath data; make_caseS; make_caseL
 ```
-
-## Legacy offer-price floor parameter
-
-The existing CaseS and CaseL workbooks contain `pi_min = 0` under `Parameters`. This is a legacy field, not a bound enforced in the reported cases: the numerical data reader `m01_read_data.m` skips it. Negative reference offers are allowed, consistent with the minimum of −2.06 US$/MWh in Supplementary Table S5. The generator scripts now label the field as unused; existing published workbooks retain their original structure.
