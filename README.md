@@ -26,10 +26,6 @@ Both cases use the study day 26 October 2026 with 48 half-hourly intervals (Sing
 
 Power in MW, energy in MWh, costs in US$, prices in $/MWh. Amounts in S$, RM and THB are converted at the ECB reference rates of the study day (1.2806 SGD/USD, 4.0875 MYR/USD, 33.805 THB/USD), as in the supplementary material.
 
-## Offer price floor clarification
-
-The legacy `pi_min = 0` entry in the `Parameters` sheets is **not used** by the numerical model or the case studies. It is retained only for backward compatibility with the published workbook layout. The model intentionally permits negative reference offer prices; Table S5 of the supplementary material reports a minimum of −2.06 US$/MWh in both cases. The data reader explicitly skips `pi_min`; no offer-price floor is imposed by that entry. The market-rule price limits discussed in the paper are distinct from this unused legacy field.
-
 ## Regenerating the workbooks
 
 The workbooks were generated with MATLAB R2026b. From the repository root:
