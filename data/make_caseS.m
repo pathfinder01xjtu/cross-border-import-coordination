@@ -83,7 +83,6 @@ params = param_table({
     "dt", 0.5, "time step", "Δt", "h", "public data", "EMA half-hourly trading periods"
     "eta_hvdc", c.eta_hvdc, "corridor efficiency from sending to receiving side", "η", "pu", "study assumption", "fixed-efficiency proxy"
     "tau_res", c.tau_res, "reserve response time", "τ", "h", "study assumption", "10 min, " + s.nems_reserve
-    "pi_min", 0, "legacy parameter (unused in case studies)", "πmin", "$/MWh", "legacy / not applied", "Not used by m01_read_data; negative reference offers are permitted (see Supplementary Table S5)"
     "pi_max", round(c.pi_max, 2), "offer price cap", "πmax", "$/MWh", "public data", s.price_cap + ", rounded to 2 decimals"
     "alpha_off", 0.5, "offer weight", "α", "pu", "study assumption", "sensitivity 0 / 0.5 / 1"
     "delta_block", 1, "Stage III pricing block", "δ", "MW", "study assumption", "eq:mcblock"
